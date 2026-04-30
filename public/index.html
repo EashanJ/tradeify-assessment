@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tradeify Live Dashboard</title>
+    <link rel="stylesheet" href="/public/styles.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Tradeify Live Dashboard</h1>
+        <p id="status">Connecting...</p>
+        <div class="controls">
+          <button id="wsBtn">Use WebSocket</button>
+          <button id="sseBtn">Use SSE</button>
+        </div>
+      </header>
+      <section>
+        <table>
+          <thead>
+            <tr>
+              <th>Account</th>
+              <th>Position</th>
+              <th>Avg Price</th>
+              <th>Realized PnL</th>
+              <th>Unrealized PnL</th>
+              <th>Daily PnL</th>
+              <th>Trades</th>
+              <th>Win Rate</th>
+              <th>Risk</th>
+              <th>Violations</th>
+            </tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </section>
+    </main>
+    <script src="/public/app.js"></script>
+  </body>
+</html>
